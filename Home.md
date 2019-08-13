@@ -1,16 +1,19 @@
 ###  By Chaidhat Chaimongkol, started on 5 May 2019
 Written in 🌊++ and currently attempts to detects and recognises faces.
 
-### [Overview & Mission](https://github.com/Chai112/AIFRED/wiki/Overview-&-Goals)
-### [Documentation & Thought process logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
-### [Usage Instructions](https://github.com/Chai112/AIFRED/wiki/Usage-Instructions)
+### Goto [Overview & Mission](https://github.com/Chai112/AIFRED/wiki/Overview-&-Goals)
+### Goto [Documentation & Thought process logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
+### Goto [Usage Instructions](https://github.com/Chai112/AIFRED/wiki/Usage-Instructions)
+\
+\
+\
 
-## Facial Detection   🌲==👱🏼‍♀️?
+## Facial Detection   🌲==🧔🏽?
 	
 Currently almost finished.\
 Uses [Viola-Jones' paper](https://www.cs.cmu.edu/~efros/courses/LBMV07/Papers/viola-cvpr-01.pdf) as the main concept. Can create Haar Features for accurate object detection.
 	
-## Facial Recognition & Verification   🧔🏽== 👱🏼‍♀️?
+## Facial Recognition & Verification   👱🏼‍♀️== 🧔🏽?
 	
 Currently being worked on.\
 Uses [Facebook's Deepface paper](https://www.cs.toronto.edu/~ranzato/publications/taigman_cvpr14.pdf) as inspiration.\
@@ -18,7 +21,7 @@ Uses [Facebook's Deepface paper](https://www.cs.toronto.edu/~ranzato/publication
 Facial alignment & representation & verification is done with my software using GLSL programming to take advantage of GPU processing.\
 Uses Deep Learning and Convolutional Neural Networks for representation.
 	
-## Facial Identification 🧔🏽== {👩🏻,🧔🏽,👱🏼‍♀️}?
+## Facial Identification 👱🏼‍♀️== {👩🏻,🧔🏽,👱🏼‍♀️}?
 
 Currently not finished.\
 Identification is done by repeatedly verifying faces.\
