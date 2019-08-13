@@ -2,11 +2,6 @@
 ###  By Chaidhat Chaimongkol, started on 5 May 2019
 Written in 🌊++ and currently attempts to detects and recognises faces.\
 
-###
-
-# These are the documentation & thought process logs
-# These are usage instructions
-
 ## Facial Detection   🌲==👱🏼‍♀️?
 
 Currently almost finished.\
