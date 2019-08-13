@@ -1,4 +1,4 @@
-# Artificial Intellgience Facial Recognition, Emotion and Detection _AIFRED_ Project
+# Artificial Intellgience Facial Recognition, Emotion and Detection
 ###  By Chaidhat Chaimongkol, started on 5 May 2019
 Written in 🌊++ and currently attempts to detects and recognises faces.\
 
