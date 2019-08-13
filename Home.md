@@ -2,5 +2,5 @@
 Written in 🌊++ and currently attempts to detects and recognises faces.\
 
 ### Overview & Mission
-### Documentation & Thought process logs
+### [Documentation & Thought process logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
 ### Usage Instructions
