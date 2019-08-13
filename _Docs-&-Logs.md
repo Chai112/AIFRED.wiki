@@ -1,0 +1,1 @@
+The goal of AIFRED is to help with security and aid visually-disabled people browse the internet.
