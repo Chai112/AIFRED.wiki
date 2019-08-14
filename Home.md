@@ -1,5 +1,5 @@
 ###  By Chaidhat Chaimongkol, started on 5 May 2019
-Written in C++ and GLSL. Currently attempts to detects and recognises faces.
+Written in C++ and GLSL. Currently attempts to detect and recognise faces and emotion.
 
 ### Goto [Mission & Goals](https://github.com/Chai112/AIFRED/wiki/Overview-&-Goals)
 ### Goto [Technical Documentation & my thoughts logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
