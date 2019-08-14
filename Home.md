@@ -1,7 +1,7 @@
 ###  By Chaidhat Chaimongkol, started on 5 May 2019
 Written in C++ and GLSL. Currently attempts to detects and recognises faces.
 
-### Goto [Overview & Mission](https://github.com/Chai112/AIFRED/wiki/Overview-&-Goals)
+### Goto [Mission & Goals](https://github.com/Chai112/AIFRED/wiki/Overview-&-Goals)
 ### Goto [Documentation & Thought process logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
 ### Goto [Usage Instructions](https://github.com/Chai112/AIFRED/wiki/Usage-Instructions)
 # Tasks
@@ -28,7 +28,7 @@ My program's workflow: detect, align, ~~represent, classify~~, verification, ide
 	
 ## Facial Emotion Recognition
 
-No plans to be implemented
+Using OpenFace’s action units, emotion can be extrapolated from a face. This is not computed by the program but by OpenFace, and only is used as an extra feature and not my work
 \
 
 **libraries & software required -**
