@@ -12,7 +12,7 @@ Some values as writing the program
 2. Usablity
 3. Accuracy
 4. Performance
-
+In that piority
 
 ### End product:
 The application would remember people by feeding in pictures of the subject who you want to recognise\
