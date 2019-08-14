@@ -1,13 +1,10 @@
 ###  By Chaidhat Chaimongkol, started on 5 May 2019
-Written in 🌊++ and currently attempts to detects and recognises faces.
+Written in C++ and GLSL. Currently attempts to detects and recognises faces.
 
 ### Goto [Overview & Mission](https://github.com/Chai112/AIFRED/wiki/Overview-&-Goals)
 ### Goto [Documentation & Thought process logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
 ### Goto [Usage Instructions](https://github.com/Chai112/AIFRED/wiki/Usage-Instructions)
-\
-\
-\
-
+# Tasks
 ## Facial Detection   🌲==🧔🏽?
 	
 Currently almost finished.\
