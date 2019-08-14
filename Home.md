@@ -30,7 +30,7 @@ My program's workflow: detect, align, ~~represent, classify~~, verification, ide
 
 Using OpenFace’s action units (similar to the aforementioned Haar face classifiers), emotion can be extrapolated from a face. This is not computed by my program but by OpenFace and is not my work.
 
-### Goto [Technical Documentation & my thoughts logs] (https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs) for more indepth writing by me
+### Goto [Technical Documentation & my thoughts logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs) for more indepth writing by me
 
 **libraries & software required -**
 * GLFW
