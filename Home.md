@@ -2,9 +2,9 @@
 Written in C++ and GLSL. Currently attempts to detects and recognises faces.
 
 ### Goto [Mission & Goals](https://github.com/Chai112/AIFRED/wiki/Overview-&-Goals)
-### Goto [Documentation & Thought process logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
+### Goto [Technical Documentation & my thoughts logs](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
 ### Goto [Usage Instructions](https://github.com/Chai112/AIFRED/wiki/Usage-Instructions)
-# Tasks
+# Summary of Tasks
 ## Facial Detection   🌲==🧔🏽?
 	
 Currently almost finished.\
@@ -28,8 +28,9 @@ My program's workflow: detect, align, ~~represent, classify~~, verification, ide
 	
 ## Facial Emotion Recognition
 
-Using OpenFace’s action units, emotion can be extrapolated from a face. This is not computed by the program but by OpenFace, and only is used as an extra feature and not my work
-\
+Using OpenFace’s action units (similar to the aforementioned Haar face classifiers), emotion can be extrapolated from a face. This is not computed by my program but by OpenFace and is not my work.
+
+### Goto [Technical Documentation & my thoughts logs] (https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs) for more indepth writing by me
 
 **libraries & software required -**
 * GLFW
