@@ -7,6 +7,13 @@ The AIFRED Project, initally was a Chrome extension, running on JS designed to d
 The goal shifted to recognising faces, to give context to a picture or image on-screen or in a live video feed. This could potentially help visually-disabled people become more comfortable with technology and understand more context inside of pictures with Artificial Intelligence.\
 Also, it is to push myself to improve my coding, understanding of CS and be fun to work on.
 
+Some values as writing the program
+1. Open soucred
+2. Usablity
+3. Accuracy
+4. Performance
+
+
 ### End product:
 The application would remember people by feeding in pictures of the subject who you want to recognise\
 \
