@@ -3,7 +3,6 @@ Written in C++ and GLSL. Currently attempts to detect and recognise faces and em
 
 ### Goto [Mission & Goals](https://github.com/Chai112/AIFRED/wiki/Overview-&-Goals)
 ### Goto [Technical Documentation & My Thought processes](https://github.com/Chai112/AIFRED/wiki/Docs-&-Logs)
-### Goto [Usage Instructions](https://github.com/Chai112/AIFRED/wiki/Usage-Instructions)
 # Summary of Tasks
 ## Facial Detection   🌲==🧔🏽?
 	
